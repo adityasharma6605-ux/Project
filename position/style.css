@@ -1,0 +1,161 @@
+/**{
+    height: 1000vh;
+    
+}
+
+.boxes{
+
+    width: 400px;
+    height: 400px;
+    background-color:pink;
+    margin: 100px auto;
+}
+.box{ width: 100px;
+height: 100px;
+}
+.red{
+    background-color: red;
+    position: relative;
+    left: 150px;
+    top: 150px;
+}
+.yellow{
+    background-color: yellow;
+    position:absolute;
+    left: 400px;
+      background-color: yellow;
+    position:fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 1;
+}
+.blue{
+    background-color: blue;
+    position:fixed;
+    bottom: 50px;
+    right: 50px;
+    z-index: 2;
+}
+.green{
+    background-color: green;
+    position: sticky;
+    top: 200px;
+
+}*/
+
+/* Reset some default styles *//*
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: #6c5ce7;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.categories {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.categories h2 {
+  margin-bottom: 20px;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.category {
+  background-color: #dfe6e9;
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.category:hover {
+  background-color: #b2bec3;
+}
+
+.featured {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.featured h2 {
+  margin-bottom: 20px;
+}
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 70px;
+}
+
+.book {
+  background-color: #b2bec3;
+  padding: 20px;
+  border-radius: 10px;
+  width: 450px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.book img {
+  max-width: 200%;
+  margin-bottom: 20px;
+}
+
+footer {
+  background-color: aqua;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}*/
+
